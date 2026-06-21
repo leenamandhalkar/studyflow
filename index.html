@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyFlow</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <header class="header">
+        <h1> StudyFlow</h1>
+        <button id ="darkModeBtn">
+            Dark Mode
+        </button>
+       
+    </header>
+    <section class="input-section">
+        <h2>Add Study Task</h2>
+        <input type ="text" id="subject" placeholder="Enter subject "/><br>
+        <input type ="text" id="topic" placeholder="Enter topic "/><br>
+        <input type ="number" id="hours" placeholder="Study hours "/>
+        <button id="addBtn">+ Add Task</button>
+        <div id="taskList"></div>
+
+    </section>
+    <button id="clearBtn">Clear All Tasks</button>
+    <input type="text" id="searchInput" placeholder="Search Task...">
+    <section class="dashboard">
+        
+        
+        <div class="card">
+            <h3>Total Hours </h3>
+            <p id="totalHours">0 Hrs</p>
+        </div>
+        <div class="card">
+            <h3> Progress</h3>
+            <div class="progress-bar">
+                <div id="progressFill"></div>
+            </div>
+        </div>
+        <div class="card">
+            <h3>Total Tasks</h3>
+            <p id ="taskCount">0</p>
+        </div>
+        <div class="card">
+            <h3>Completed Tasks</h3>
+            <p id="completedCount">0</p>
+        </div>
+        <div class="card">
+            <h3>Study Streak</h3>
+            <p id="streak">0</p>
+        </div>
+        <section class="task-section">
+            <h2>Your Tasks</h2>
+            <div id="taskList">
+                <p class="empty">No tasks yet Start Studying</p>
+            </div>
+        </section>
+
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
